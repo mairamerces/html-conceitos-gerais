@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explicação sobre o que é HTML, principais tags e exemplos de uso.">
+    <meta name="keywords" content="html, tags, hipertexto, marcação">
+    <meta name="author" content="Maira Mercês">
+    <title>Estudo sobre HTML</title>
+</head>
+<body>
+    <h1>Resumo de HTML</h1>
+    <br>
+
+    <h2>O que é HTML?</h2>
+    <p>
+        HTML (HyperText Markup Language) é a linguagem padrão utliizada para a criação e estruturação de páginas na web. Ele não é uma linguagem de programação, mas sim de marcação, o que significa que sua função é indicar a função e a hierarquia de cada elemento do conteúdo. Para isso, utliiza “tags” (como &lt;h1&gt;, &lt;p&gt;, &lt;a&gt;) que delimitam e identificam títulos, parágrafos, links, imagens, tabelas e outros componentes.
+    </p>
+    <p>
+        O HTML serve como a base estrutural de um site: organiza as informações de forma compreensível para os navegadores, que interpretam o código e exibem o conteúdo ao usuário. Em conjunto com o CSS (responsável pelo estlio) e o JavaScript (responsável pela interatividade), forma o núcleo essencial do desenvolvimento web.
+    </p>
+
+    <h2>Principais Tags</h2>
+    <p>*Recomendo apertar ctrl+U para ver o código na prática. Ou clicar com o botão direito e ir em "Inspencionar código fonte".</p>
+
+    <h3>Tag de Títulos</h3>
+    <p>
+        Serve para títulos. Sendo h1 o principal e de maior importância e o h6 de "menor" importância, ao criar um site o h1 deve ser usado apenas uma vez para que o código fique claro para o navegador. Lembrando que o HTML é uma linguagem semântica, então a função dos títulos não é estliizar o texto e sim dizer qual a importância e papel dos textos colocados dentro das tags, sendo a importância de acordo com a númeração (h1, h2, h3, h4, h5, h6) e o papel de título.
+    </p>
+    <h1>h1 - Título Principal</h1>
+    <h2>h2 - Título Secundário</h2>
+    <h3>h3 - Título Terciário</h3>
+    <h4>h4 - Título 4</h4>
+    <h5>h5 - Título 5</h5>
+    <h6>h6 - Título 6</h6>
+
+    <hr>
+
+    <h3>Tags de texto</h3>
+
+    <p>p - para parágrafo</p>
+
+    <p><b>Negrito apenas</b></p>
+
+    <p><strong>Negrito com o intuito de dar ênfase</strong></p>
+
+    <p><i>Itálico</i></p>
+    
+    <p><u>Sublinhado</u></p>
+
+    <p><small>texto pequeno</small></p>
+    
+    <p><del>Texto riscado</del></p>
+    
+    <p>2<sup>Superior</sup></p>
+
+    <p>2<sub>Inferior</sub></p>
+
+    <p><mark>Marca texto</mark></p>
+
+    <p>&lt;hr &gt; para quebra de linha:<p>
+    <hr>
+
+    <h3>Tag br e diferença com a tag p</h3>
+    <p>
+        Para cada novo parágrafo devemos usar a tag p. A tag &lt;br&gt; serve para quebra de linha somente. Pode ser usada por exemplo para a escrita de um poema ou de um endereço.
+    </p>
+    <p>
+        Exemplo:
+        <br>
+        Rua das Flores, 123<br>
+        Bairro Centro<br>
+        São Paulo - SP
+    </p>
+
+    <hr>
+
+    <h3>Tags de Citação</h3>
+
+    <p>A tag &lt;abbr&gt; serve para explicar uma sigla, como <abbr title="HyperText Markup Language">HTML</abbr>.</p>
+    
+    <p>A tag &lt;address&gt; serve para endereços geográficos, de e-mali ou até telefone do próprio site, como por exemplo: <address> mairamercess@gmali.com </address></p>
+    
+    <p>A tag &lt;cite&gt; é usada para indicar uma referência a uma obra - pode ser um livro, flime, música, artigo, pintura, site etc. Exemplo: Eu amo o livro <cite>A volta ao mundo em 80 dias</cite>.</p>
+    
+    <p>A tag &lt;q&gt; é usada para citações curtas e dentro do texto. Exemplo, Bob Marley disse: <q>Vocês riem de mim por eu ser diferente, e eu rio de vocês por serem todos iguais</q>. </p>
+    
+    <p>
+        A tag &lt;blockquote&gt; é usada para citações longas ou em destaque e deve ser fora da tag &lt;p&gt;:
+    </p>
+    <blockquote>
+      “A imaginação é mais importante que o conhecimento. 
+      O conhecimento é limitado. 
+      A imaginação envolve o mundo.”
+    </blockquote>
+    <p>— Albert Einstein</p>
+    
+    <p><bdo dir="rtl">Essa tag serve para inverter textos da direita para esquerda.</bdo></p>
+
+    <hr>
+
+    <h3>Tag de links</h3>
+
+    <p>Link absoluto:</p>
+    <a href="https://www.pudim.com.br/" target="_blank" rel="noopener noreferrer">Pudim</a>
+
+    <p>Link relativo</p>
+    <a href="sobre.html">Sobre nós</a>
+
+    <hr>
+
+    <h3>Tag img</h3>
+    <img src="img/cat-5361404_640.jpg" alt="gato branco de olhos azuis olhando pela janela" width="300">
+
+    <p>Imagens também podem ser links clicáveis:</p>
+    <a href="https://www.pudim.com.br/" target="_blank" rel="noopener noreferrer"><img src="img/pudim.jpg" alt="pudim" width="300"></a>
+
+    <hr>
+
+    <h3>Tabelas</h3>
+
+    <table width="600" style= "border:1">
+        <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Ocupação</th>
+        </tr>
+        <tr>
+            <td>Maria</td>
+            <td>30</td>
+            <td>Advogada</td>
+        </tr>
+        <tr>
+            <td>João</td>
+            <td>25</td>
+            <td>Motorista</td>
+        </tr>
+        <tr>
+            <td>Milene</td>
+            <td>23</td>
+            <td>Babá</td>
+        </tr>
+    </table>
+
+    <h3>Lista não ordenada</h3>
+
+    <ul>
+        <li>Arroz</li>
+        <li>Feijão</li>
+        <li>Macarrão</li>
+    </ul>
+
+    <h3>Lista Ordenada</h3>
+
+    <ol>
+        <li>Arroz</li>
+        <li>Feijão</li>
+        <li>Macarrão</li>
+    </ol>
+
+    <h3>Iframes</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nPEpaft1y1k?si=NO0ZTbyG1iPaywNd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <p>Clique num link para ver na mesma página:</p>
+
+    <a href="sobre.html" target="meu-iframe">Sobre nós</a>
+    <a href="contato.html" target="meu-iframe">Contato</a>
+
+    <iframe src="" name="meu-iframe" frameborder="0" width="100%"></iframe>
+
+    <h3>Formulários</h3>
+    <a href="formulario.html" >Formulário</a>
+
+    <h3>Áudio</h3>
+    <p>
+        Música do site <a href="https://artlist.io/royalty-free-music" target="_blank">https://artlist.io/royalty-free-music</a>, sem direitos autorais.
+    </p>
+    <audio controls controlsList="nodownload">
+        <source src="audio/Assaf Ayalon - Willie.mp3" type="audio/mpeg ">
+    </audio>
+
+    <h3>Vídeo</h3>
+    <p>Vídeo de <a href="https://pixabay.com/pt/users/thamnguyen901096-22973343/?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=85467">thamnguyen901096</a> no <a href="https://pixabay.com/pt//?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=85467">Pixabay</a></p>
+    <video poster="img/cat-5361404_640.jpg" controls controlsList="nodownload" width="50%">
+        <source src="video/videodegato.mp4" type="video/mp4">
+    </video>
+
+</body>
+</html>

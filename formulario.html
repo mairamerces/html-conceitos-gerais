@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulário Aqui</h1>
+
+    <form action="">
+        <div>
+            <label for="campo_nome">Nome:</label>
+            <input id="campo_nome" type="text" placeholder="Digite seu nome aqui" required>
+        </div>
+        <br>
+        <div>
+            <label for="campo_email">E-mail:</label>
+            <input id="campo_email" type="email" placeholder="Digite um e-mail" required>
+        </div>
+        <br>
+        <div>
+            <label for="campo_senha">Senha:</label>
+            <input id="campo_senha" type="password" placeholder="Digite uma senha" required>
+        </div>
+        <br>
+        
+        <h3>Animal de estimação</h3>
+        <div>
+             <input type="radio" id="dog" name="animal" value="Cachorro">
+             <label for="dog">Cachorro</label>
+        </div>
+        <br>
+        <div>
+             <input type="radio" id="cat" name="animal" value="Gato">
+             <label for="cat">Gato</label>
+        </div>
+        <br>
+         <div>
+             <input type="radio" id="bird" name="animal" value="Passarinho">
+             <label for="bird">Passarinho</label>
+        </div>
+
+        <br>
+        <h3>O que você tem em casa?</h3>
+        <div>
+            <input type="checkbox" name="item1" value="TV">
+            <label for="item1">TV</label>
+        </div>
+        <br>
+        <div>
+            <input type="checkbox" name="item2" value="Geladeira">
+            <label for="item2">Geladeira</label>
+        </div>
+        <br>
+        <div>
+            <input type="checkbox" name="item3" value="Computador">
+            <label for="item3">Computador</label>
+        </div>
+        
+        <br>
+        <h3>Escolha uma cor:</h3>
+        <div>
+            <select name="cores" id="">
+                <option disabled selected value="">Selecione uma cor</option>
+                <option value="vermelho">Vermelho</option>
+                <option value="azul">Azul</option>
+                <option value="amarelo">Amarelo</option>
+                <option value="verde">Verde</option>
+            </select>
+        </div>
+
+        <br>
+        <h3>Digite sua mensagem:</h3>
+        <div>
+            <textarea name="" rows="15" cols="55" placeholder="Digite aqui sua mensagem" id=""></textarea>
+        </div>
+
+        <br>
+        <div>
+            <input type="submit"  value="Enviar Formulário"> 
+        </div>
+    </form>
+
+    <br>
+    <button>Clique aqui</button>
+
+    <br>
+    <hr>
+    <br>
+
+    <a href="index.html">Voltar para principal</a>
+</body>
+</html>
